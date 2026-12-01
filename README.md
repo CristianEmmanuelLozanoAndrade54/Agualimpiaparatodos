@@ -2,12 +2,8 @@
 
 Equipo: EQ-07
 
-## Integrantes
-
-- Cristian Emmanuel Lozano Andrade - Coordinación
-- Alexis Rubio Galván - Análisis
-- Cristian Emmanuel Lozano Andrade - Desarrollo
-- Alexis Rubio Galván - Calidad y documentación
+## Integrante
+- Alexis Rubio Galván - Análisis -coordinacion - Desarrollo - Calidad y documentación
 
 ## Organización
 
