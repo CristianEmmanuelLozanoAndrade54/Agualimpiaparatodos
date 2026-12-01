@@ -1,6 +1,6 @@
 ## Agua limpia para todos
 
-Equipo: EQ-07
+Equipo:eq 09
 
 ## Integrante
 - Alexis Rubio Galván - Análisis -coordinacion - Desarrollo - Calidad y documentación
